@@ -59,7 +59,42 @@ Default is disabled.
 To use NTTS, the flag needs to be enabled or to use GTTS the flag needs to be disabled.<br>
 Default is enabled.
 <br><br>
-
+`--accent` is only used when NTTS is disabled and affects the accent used for GTTS. It will have no affect is NTTS is enabled. It can use any of the google tlds to determine the accent.<br>
+Valid options include: <br>
+`com.mx`, `co.uk`, `com.au`, `us`, `ca`, `co.in`, `ie`, `co.za`. <br>
+Default is `com.mx`.
+<br><br>
+`--voice` is only used when NTTS is enabled and affects the voice used during synthesis. You can use any of the SpeechT5 voices.<br>
+Valid options include: <br>
+`ScottishMale`, `USMale1`, `USFemale1`, `CanadianMale`, `IndianMale`, `USMale2`, `USFemale2`. <br>
+Default is `USFemale2`.
+<br><br>
+`--video-path` or `-v` is used to give the absolute path to a video file that will be used in the background of the video. <br>
+If you are using the developer build, the default option will not work unless you add a video file named *video1.mp4* inside of the defaults folder. <br>
+Default is the video that is stored inside of the `reddit-2-video/defaults` folder.
+<br><br>
+`--music` is used to give the path of a music file (e.g. mp3) that will play in the background throughout the whole video. You can also change the volume of the music by adding a comma between the path like shown below:<br>
+`--music=<path>,<volume>`<br>
+By default, no music is played in the background.
+<br><br>
+`--output` or `-o` is a pointer to the directory where the final generated video will be stored. If it is not given then the video will save where the command was called from.
+<br><br>
+`--file-type` is used to determine the video file extension for the generated video. If there is a file extension given in the `-o` option, this will override it. <br>
+Valid options include: <br>
+`mp4`, `avi`, `mov`, `flv`<br>
+Default is `mp4`.
+<br><br>
+`--framerate` is used to determine the final framerate of the generated video.<br>
+Valid options include: <br>
+`15`, `30`, `45`, `60`, `75`, `120`, `144` <br>
+Default is `45`.
+<br><br>
+`--verbose` is a flag that allows for you to see a more detailed output, especially useful when running the ffmpeg command. This will allow for you to see the process in realtime and understand more clearly what is happening.<br>
+Default is disabled.
+<br><br>
+`--override` is a flag that lets you override the video file if a video file already exists in the specified `-o` location. If not supplied, then you will need to confirm the override process.<br>
+It is essentially the same as using the `-y` flag in ffmpeg.<br>
+Default is disabled.
 ***
 ##### reddit-2-video flush
 To delete any temporary files or clear the visited log, you can run the command <br>
