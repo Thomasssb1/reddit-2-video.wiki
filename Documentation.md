@@ -6,7 +6,8 @@ Another thing to note is that all flags can be disabled by adding *no* in front 
 `--post-confirmation` can be disabled like so `--no-post-confirmation`.
 
 ### Commands
-There are a total of 3 commands. 
+There are a total of 3 commands.
+##### reddit-2-video 
 The main command is <br>
 `reddit-2-video`<br>
 and requires no keyword afterwards.<br>
@@ -60,7 +61,7 @@ Default is enabled.
 <br><br>
 
 ***
-
+##### reddit-2-video flush
 To delete any temporary files or clear the visited log, you can run the command <br>
 `reddit-2-video flush`<br>
 This command is not necessary, but will remove all temporary data - freeing up more space. Although, this is done automatically but may be required if you force exit reddit-2-video during video generation.<br>
@@ -69,7 +70,7 @@ The main purpose of this command is to remove any of the past reddit posts that 
 `--post` or `-p` can be used to specify a link to a reddit post to remove a single reddit post from the visited log.
 
 ***
-
+##### reddit-2-video install
 To install any of the dependencies you can run the command <br>
 `reddit-2-video install`<br>
 This will install ffmpeg and any of the python dependencies. You need to run this command in an *elevated shell* in order for ffmpeg to install properly. This process will use choco, scoop or winget on windows in order to install ffmpeg. Linux and MacOS clones the github repository in order to install ffmpeg, and this method is also a fallback for windows if choco, scoop or winget is not present.
